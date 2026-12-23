@@ -5,7 +5,7 @@ HTMLとCSSで作成したレスポンシブ対応のWEBページ
  - HTML/CSSによるレスポンシブページの制作
    
 ## 公開ページ
- - [Webサイトを見る](https://carminrd.github.io/webpage/)
+ - [Webページを見る](https://carminrd.github.io/webpage/)
 
 ## ファイル構成
 ```
